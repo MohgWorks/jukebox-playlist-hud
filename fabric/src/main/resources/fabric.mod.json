@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "jukeboxhud",
+  "version": "${version}",
+  "name": "Jukebox Playlist HUD",
+  "description": "Shows the song a nearby jukebox is playing and what's up next in its Deep Freeze playlist chest, with keys to skip and shuffle.",
+  "authors": ["MohgWorks"],
+  "contact": {
+    "sources": "https://github.com/Mohg1526/jukebox-playlist-hud",
+    "issues": "https://github.com/Mohg1526/jukebox-playlist-hud/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/jukeboxhud/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.mohgworks.jukeboxhud.fabric.JukeboxHudFabric"],
+    "client": ["dev.mohgworks.jukeboxhud.fabric.JukeboxHudFabricClient"]
+  },
+  "mixins": ["jukeboxhud.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.4 <26.5",
+    "fabric-api": "*"
+  }
+}

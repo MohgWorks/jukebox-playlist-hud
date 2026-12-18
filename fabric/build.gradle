@@ -1,0 +1,16 @@
+plugins { id 'net.fabricmc.fabric-loom' version '1.20.2' }
+version = "${mod_version}+26.4-fabric"
+group = 'dev.mohgworks.playlisthud'
+base { archivesName = 'jukeboxplaylisthud' }
+dependencies {
+  minecraft 'com.mojang:minecraft:26.4.1'
+  implementation 'net.fabricmc:fabric-loader:0.20.1'
+  implementation 'net.fabricmc.fabric-api:fabric-api:0.169.5+26.4.1'
+}
+sourceSets.main {
+  java.srcDir '../common/src/main/java'
+  resources.srcDir '../common/src/main/resources'
+}
+java { toolchain { languageVersion = JavaLanguageVersion.of(25) } }
+tasks.withType(JavaCompile).configureEach { options.release = 25 }
+processResources { inputs.property 'version', project.version; filesMatching('fabric.mod.json') { expand 'version': project.version } }

@@ -1,0 +1,23 @@
+{
+  "key.category.jukeboxhud.controls": "Jukebox Playlist HUD",
+  "key.jukeboxhud.skip": "Skip song",
+  "key.jukeboxhud.shuffle": "Shuffle playlist",
+  "key.jukeboxhud.toggle": "Show/hide jukebox HUD",
+
+  "jukeboxhud.hud.now_playing": "Now playing",
+  "jukeboxhud.hud.up_next": "Up next",
+  "jukeboxhud.hud.more": "+%s more",
+  "jukeboxhud.hud.repeat": "Repeats this song",
+  "jukeboxhud.hud.hint_skip": "%s Skip",
+  "jukeboxhud.hud.hint_shuffle": "%s Shuffle",
+
+  "jukeboxhud.msg.skipped": "Skipped to %s",
+  "jukeboxhud.msg.shuffled": "Shuffled %s discs",
+  "jukeboxhud.msg.nothing_next": "No other disc in the playlist chest",
+  "jukeboxhud.msg.too_few": "Need at least 2 discs in the chest to shuffle",
+  "jukeboxhud.msg.no_playlist": "Put a chest on the jukebox to make a playlist",
+  "jukeboxhud.msg.not_allowed": "You can't change this jukebox here",
+  "jukeboxhud.msg.server_missing": "Skip and shuffle need Jukebox Playlist HUD on the server",
+  "jukeboxhud.msg.hud_on": "Jukebox HUD shown",
+  "jukeboxhud.msg.hud_off": "Jukebox HUD hidden"
+}

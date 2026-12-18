@@ -1,0 +1,29 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Mohg1526/jukebox-playlist-hud/issues"
+
+[[mods]]
+modId = "jukeboxhud"
+version = "${version}"
+displayName = "Jukebox Playlist HUD"
+authors = "MohgWorks"
+iconFile = "assets/jukeboxhud/icon.png"
+description = '''Shows the song a nearby jukebox is playing and what's up next in its Deep Freeze playlist chest, with keys to skip and shuffle.'''
+
+[[mixins]]
+config = "jukeboxhud.mixins.json"
+
+[[dependencies.jukeboxhud]]
+modId = "neoforge"
+type = "required"
+versionRange = "[26.4,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.jukeboxhud]]
+modId = "minecraft"
+type = "required"
+versionRange = "[26.4,26.5)"
+ordering = "NONE"
+side = "BOTH"
